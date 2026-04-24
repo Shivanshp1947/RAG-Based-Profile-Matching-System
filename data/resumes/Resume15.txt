@@ -1,0 +1,21 @@
+Name: Riya Kapoor
+Email: riya.ai@gmail.com
+Phone: +91-9901234569
+Location: Noida, India
+
+Summary:
+AI Engineer specializing in NLP and LLM applications.
+
+Skills:
+Python, NLP, Transformers, OpenAI
+
+Experience:
+AI Engineer | StartupX | 2023–Present
+
+Education:
+B.Tech | IPU | 2023
+
+Projects:
+- NLP classifier
+
+Experience Years: 2

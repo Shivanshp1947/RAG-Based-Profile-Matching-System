@@ -1,0 +1,29 @@
+Name: Shreya Das
+Email: shreya.das.fs@gmail.com
+Phone: +91-9122233344
+Location: Kolkata, India
+
+Summary:
+Frontend-focused Full Stack Developer with 3+ years of experience building responsive web applications using React.js and Next.js.
+
+Skills:
+React.js, Next.js, JavaScript, HTML, CSS, Node.js, REST APIs, MongoDB
+
+Experience:
+Frontend Developer | WebWorks | 2022–Present
+- Developed responsive UI using React.js and Next.js
+- Improved UI performance and accessibility
+- Integrated frontend with backend APIs
+
+Junior Developer | CodeNest | 2021–2022
+- Built reusable UI components
+- Worked on frontend bug fixes and enhancements
+
+Education:
+B.Tech in IT | WBUT | 2021
+
+Projects:
+- Admin Dashboard UI
+- Portfolio Builder Platform
+
+Experience Years: 3

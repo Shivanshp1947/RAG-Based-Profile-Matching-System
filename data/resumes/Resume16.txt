@@ -1,0 +1,29 @@
+Name: Vivek Tiwari
+Email: vivek.tiwari.dev@gmail.com
+Phone: +91-9011122233
+Location: Lucknow, India
+
+Summary:
+Backend Developer with 5 years of experience building scalable APIs and distributed systems using Node.js and PostgreSQL. Strong focus on performance optimization and cloud deployment.
+
+Skills:
+Node.js, Express.js, PostgreSQL, MongoDB, REST APIs, AWS, Docker, Redis, Microservices
+
+Experience:
+Backend Developer | TechSphere | 2021–Present
+- Developed scalable microservices using Node.js
+- Optimized PostgreSQL queries reducing latency by 30%
+- Implemented Redis caching layer
+
+Software Engineer | SoftEdge | 2019–2021
+- Built REST APIs using Express.js
+- Worked on MongoDB and API integrations
+
+Education:
+B.Tech CSE | AKTU | 2019
+
+Projects:
+- Order Management Microservices System
+- High-performance REST API platform
+
+Experience Years: 5

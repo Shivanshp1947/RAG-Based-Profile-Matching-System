@@ -1,0 +1,23 @@
+Name: Harsh Vardhan
+Email: harsh.node@gmail.com
+Phone: +91-9066677788
+Location: Bangalore, India
+
+Summary:
+Senior Node.js Developer with 6 years experience in distributed backend systems and caching strategies.
+
+Skills:
+Node.js, Redis, PostgreSQL, Docker, AWS, Microservices
+
+Experience:
+Senior Developer | Flipkart | 2020–Present
+- Built scalable microservices
+- Implemented Redis caching improving performance
+
+Education:
+B.Tech | VTU | 2020
+
+Projects:
+- High-scale backend system
+
+Experience Years: 6

@@ -1,0 +1,29 @@
+Name: Nitin Yadav
+Email: nitin.cloud@gmail.com
+Phone: +91-9044455566
+Location: Gurugram, India
+
+Summary:
+Cloud Engineer with 4 years experience in AWS, Kubernetes, and DevOps practices.
+
+Skills:
+AWS, Kubernetes, Docker, CI/CD, Terraform, Monitoring, DevOps
+
+Experience:
+Cloud Engineer | Accenture | 2021–Present
+- Deployed cloud infrastructure on AWS
+- Managed Kubernetes clusters
+- Built CI/CD pipelines
+
+DevOps Engineer | CloudTech | 2019–2021
+- Automated deployments using Jenkins
+- Containerized applications
+
+Education:
+B.Tech IT | Delhi University | 2019
+
+Projects:
+- Cloud monitoring system
+- Kubernetes-based deployment
+
+Experience Years: 4

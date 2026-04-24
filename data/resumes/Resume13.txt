@@ -1,0 +1,21 @@
+Name: Mehul Shah
+Email: mehul.java@gmail.com
+Phone: +91-9889012347
+Location: Ahmedabad, India
+
+Summary:
+Java Developer with strong experience in enterprise applications.
+
+Skills:
+Java, Spring, Hibernate, MySQL
+
+Experience:
+Developer | Wipro | 2021–Present
+
+Education:
+B.Tech | GTU | 2021
+
+Projects:
+- ERP system
+
+Experience Years: 4

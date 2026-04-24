@@ -1,0 +1,29 @@
+Name: Anjali Verma
+Email: anjali.verma.fs@gmail.com
+Phone: +91-9022233344
+Location: Noida, India
+
+Summary:
+Full Stack Developer with 4 years experience in building scalable web applications using React.js and Node.js.
+
+Skills:
+React.js, Next.js, Node.js, MongoDB, PostgreSQL, GraphQL, Docker, AWS
+
+Experience:
+Full Stack Developer | WebStack | 2021–Present
+- Built full-stack applications using MERN stack
+- Designed REST and GraphQL APIs
+- Improved frontend performance by 25%
+
+Software Engineer | CodeLabs | 2019–2021
+- Developed UI using React.js
+- Integrated backend APIs
+
+Education:
+B.Tech IT | IPU | 2019
+
+Projects:
+- SaaS dashboard system
+- Real-time collaboration tool
+
+Experience Years: 4

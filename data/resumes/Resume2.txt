@@ -1,0 +1,31 @@
+Name: Sneha Kapoor
+Email: sneha.kapoor.dev@gmail.com
+Phone: +91-9123456780
+Location: Delhi, India
+
+Summary:
+Full Stack Developer with 4 years of experience building scalable web applications using React.js, Next.js, and Node.js. Strong focus on performance and clean architecture.
+
+Skills:
+React.js, Next.js, Node.js, Python, FastAPI, MongoDB, PostgreSQL, GraphQL, Docker, AWS, CI/CD
+
+Experience:
+Full Stack Developer | WebGenix | 2021–Present
+- Built full-stack applications using React and Node.js
+- Designed REST and GraphQL APIs
+- Implemented async processing for high-performance systems
+- Deployed applications on AWS with Docker
+
+Software Engineer | AppWorks | 2019–2021
+- Developed responsive UI using React.js
+- Integrated backend APIs using Node.js
+- Optimized application performance
+
+Education:
+B.Tech in IT | IP University | 2019
+
+Projects:
+- E-commerce platform using MERN stack
+- Real-time chat app using WebSockets
+
+Experience Years: 4

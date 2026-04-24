@@ -1,0 +1,24 @@
+Name: Priya Sharma
+Email: priya.ai@gmail.com
+Phone: +91-9856789014
+Location: Delhi, India
+
+Summary:
+AI Engineer with expertise in NLP, RAG systems, and OpenAI APIs.
+
+Skills:
+Python, OpenAI, NLP, LangChain, FAISS, Machine Learning
+
+Experience:
+AI Engineer | AI Labs | 2023–Present
+- Built RAG pipelines for document retrieval
+- Developed chatbot using GPT
+
+Education:
+B.Tech CSE | NSUT | 2023
+
+Projects:
+- Resume matcher system
+- Chatbot using LangChain
+
+Experience Years: 2

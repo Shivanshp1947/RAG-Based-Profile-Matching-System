@@ -1,0 +1,29 @@
+Name: Aditya Singh
+Email: aditya.singh.dev@gmail.com
+Phone: +91-9812345670
+Location: Pune, India
+
+Summary:
+Backend Developer with 5 years of experience in Node.js, microservices, and scalable systems. Strong expertise in PostgreSQL and API design.
+
+Skills:
+Node.js, Express.js, PostgreSQL, MongoDB, REST APIs, Docker, AWS, Redis
+
+Experience:
+Backend Engineer | ZetaTech | 2021–Present
+- Developed scalable REST APIs using Node.js
+- Optimized PostgreSQL queries improving performance by 35%
+- Implemented Redis caching
+
+Software Engineer | DevSoft | 2019–2021
+- Built backend modules using Node.js
+- Worked on MongoDB and API integrations
+
+Education:
+B.Tech CSE | Pune University | 2019
+
+Projects:
+- Microservices-based payment system
+- API gateway using Node.js
+
+Experience Years: 5

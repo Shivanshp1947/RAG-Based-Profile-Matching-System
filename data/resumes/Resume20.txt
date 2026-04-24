@@ -1,0 +1,29 @@
+Name: Pooja Singh
+Email: pooja.ai@gmail.com
+Phone: +91-9055566677
+Location: Delhi, India
+
+Summary:
+AI Engineer with expertise in NLP, machine learning, and OpenAI-based applications.
+
+Skills:
+Python, NLP, Machine Learning, OpenAI API, LangChain, FAISS, Deep Learning
+
+Experience:
+AI Engineer | AIWorks | 2023–Present
+- Built NLP pipelines for classification tasks
+- Developed chatbot using OpenAI APIs
+- Implemented vector search using FAISS
+
+ML Engineer | DataLabs | 2022–2023
+- Worked on text classification and preprocessing
+- Trained ML models
+
+Education:
+B.Tech CSE | NSUT | 2022
+
+Projects:
+- Resume Matching System (RAG)
+- Sentiment Analysis Engine
+
+Experience Years: 2

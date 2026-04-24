@@ -1,0 +1,24 @@
+Name: Kunal Arora
+Email: kunal.cloud@gmail.com
+Phone: +91-9845678903
+Location: Gurugram, India
+
+Summary:
+Cloud Engineer with 4 years experience in AWS and DevOps.
+
+Skills:
+AWS, Docker, Kubernetes, CI/CD, Terraform
+
+Experience:
+Cloud Engineer | Infosys | 2021–Present
+- Designed cloud infrastructure on AWS
+- Automated CI/CD pipelines
+
+Education:
+B.Tech IT | Delhi University | 2021
+
+Projects:
+- Kubernetes deployment system
+- AWS monitoring dashboard
+
+Experience Years: 4

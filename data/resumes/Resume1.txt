@@ -1,0 +1,32 @@
+Name: Rahul Verma
+Email: rahul.verma.dev@gmail.com
+Phone: +91-9876543210
+Location: Bangalore, India
+
+Summary:
+Senior Backend Engineer with 6+ years of experience in Node.js, PostgreSQL, and distributed systems. Expertise in designing scalable microservices and search architectures using Elasticsearch.
+
+Skills:
+Node.js, Express.js, PostgreSQL, MongoDB, Elasticsearch, REST APIs, Docker, AWS, Microservices, CI/CD, Redis, System Design
+
+Experience:
+Senior Backend Developer | TechNova Solutions | 2020–Present
+- Designed scalable microservices using Node.js and Express
+- Built high-performance APIs handling 1M+ requests/day
+- Optimized PostgreSQL queries reducing latency by 40%
+- Implemented Elasticsearch for advanced search features
+- Managed CI/CD pipelines using Docker and AWS
+
+Backend Developer | CodeCraft Pvt Ltd | 2018–2020
+- Developed REST APIs using Node.js
+- Worked on MongoDB and caching strategies using Redis
+- Collaborated with frontend teams (React)
+
+Education:
+B.Tech in Computer Science | VTU University | 2018
+
+Projects:
+- Distributed Search System using Elasticsearch
+- Scalable API Gateway using Node.js
+
+Experience Years: 6

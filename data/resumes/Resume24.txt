@@ -1,0 +1,31 @@
+Name: Ritesh Singh
+Email: ritesh.singh.cloud@gmail.com
+Phone: +91-9099900011
+Location: Pune, India
+
+Summary:
+Cloud Platform Engineer with 4+ years of experience in designing and deploying scalable infrastructure on AWS. Strong background in DevOps, infrastructure automation, and containerization.
+
+Skills:
+AWS, Terraform, Docker, Kubernetes, CI/CD, Jenkins, Cloud Architecture, Monitoring, Linux
+
+Experience:
+Cloud Engineer | Tata Consultancy Services | 2021–Present
+- Designed and deployed scalable cloud infrastructure on AWS
+- Automated infrastructure provisioning using Terraform
+- Implemented CI/CD pipelines reducing deployment time by 40%
+- Monitored systems using CloudWatch and Prometheus
+
+DevOps Engineer | CloudOps Pvt Ltd | 2019–2021
+- Containerized applications using Docker
+- Built automated deployment pipelines using Jenkins
+- Managed cloud environments and performed troubleshooting
+
+Education:
+B.Tech in IT | Pune University | 2019
+
+Projects:
+- Infrastructure Automation using Terraform
+- Kubernetes Deployment Platform
+
+Experience Years: 4

@@ -1,0 +1,29 @@
+Name: Kavya Nair
+Email: kavya.nair.ai@gmail.com
+Phone: +91-9100011122
+Location: Kochi, India
+
+Summary:
+AI Engineer with 2+ years of experience in Natural Language Processing and transformer-based models. Experienced in building intelligent systems using machine learning and deep learning.
+
+Skills:
+Python, NLP, Transformers, Machine Learning, Deep Learning, TensorFlow, PyTorch, Scikit-learn
+
+Experience:
+AI Engineer | AI Innovations | 2023–Present
+- Developed NLP pipelines for text classification and sentiment analysis
+- Built transformer-based models using Hugging Face
+- Improved model accuracy by 15% through hyperparameter tuning
+
+ML Engineer | Data Science Labs | 2022–2023
+- Implemented machine learning models for prediction tasks
+- Performed data preprocessing and feature engineering
+
+Education:
+B.Tech in Computer Science | Kerala University | 2022
+
+Projects:
+- Sentiment Analysis System
+- News Classification using Transformer Models
+
+Experience Years: 2

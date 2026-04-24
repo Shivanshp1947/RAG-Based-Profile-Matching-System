@@ -1,0 +1,24 @@
+Name: Rohan Malhotra
+Email: rohan.malhotra.fs@gmail.com
+Phone: +91-9823456781
+Location: Gurgaon, India
+
+Summary:
+Full Stack Developer with 3.5 years experience in React.js, Next.js, and Node.js.
+
+Skills:
+React.js, Next.js, Node.js, MongoDB, PostgreSQL, Docker, AWS
+
+Experience:
+Full Stack Developer | Appify | 2022–Present
+- Built scalable apps using MERN stack
+- Integrated REST APIs and optimized UI performance
+
+Education:
+B.Tech IT | Amity University | 2022
+
+Projects:
+- SaaS dashboard platform
+- Blogging system using Next.js
+
+Experience Years: 3.5

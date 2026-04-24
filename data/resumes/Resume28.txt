@@ -1,0 +1,29 @@
+Name: Mohit Saini
+Email: mohit.saini.java@gmail.com
+Phone: +91-9133344455
+Location: Jaipur, India
+
+Summary:
+Java Developer with 4+ years of experience in backend development using Spring Boot and microservices architecture.
+
+Skills:
+Java, Spring Boot, Hibernate, MySQL, REST APIs, Microservices, Docker
+
+Experience:
+Java Developer | Infosys | 2021–Present
+- Built backend services using Spring Boot
+- Designed REST APIs for enterprise applications
+- Improved application performance and reliability
+
+Software Engineer | Tech Solutions | 2019–2021
+- Developed Java-based applications
+- Worked with MySQL database integration
+
+Education:
+B.Tech in Computer Science | RTU | 2019
+
+Projects:
+- REST API System
+- Order Processing Backend
+
+Experience Years: 4

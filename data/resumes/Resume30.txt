@@ -1,0 +1,29 @@
+Name: Isha Gupta
+Email: isha.gupta.ai@gmail.com
+Phone: +91-9155566677
+Location: Noida, India
+
+Summary:
+AI Engineer with 2+ years of experience in Retrieval-Augmented Generation (RAG), NLP, and machine learning systems.
+
+Skills:
+Python, RAG, NLP, OpenAI API, LangChain, FAISS, Machine Learning, Deep Learning
+
+Experience:
+AI Engineer | DataAI Labs | 2023–Present
+- Built RAG-based systems using vector databases
+- Developed AI chatbots using OpenAI APIs
+- Implemented document chunking and semantic search pipelines
+
+ML Engineer | AI Solutions | 2022–2023
+- Developed NLP models for text classification
+- Performed data preprocessing and feature engineering
+
+Education:
+B.Tech in Computer Science | IP University | 2022
+
+Projects:
+- RAG-based Resume Matcher
+- AI Chatbot using LangChain
+
+Experience Years: 2

@@ -1,0 +1,21 @@
+Name: Arjun Mehta
+Email: arjun.cloud@gmail.com
+Phone: +91-9890123458
+Location: Mumbai, India
+
+Summary:
+Cloud Engineer with DevOps expertise.
+
+Skills:
+AWS, Docker, Kubernetes, Jenkins
+
+Experience:
+Cloud Engineer | Capgemini | 2022–Present
+
+Education:
+B.Tech | Mumbai University | 2022
+
+Projects:
+- CI/CD pipeline system
+
+Experience Years: 3

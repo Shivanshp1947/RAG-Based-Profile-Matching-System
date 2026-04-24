@@ -1,0 +1,23 @@
+Name: Komal Arora
+Email: komal.fs@gmail.com
+Phone: +91-9077788899
+Location: Chandigarh, India
+
+Summary:
+Frontend-focused Full Stack Developer with 3 years experience in React and GraphQL.
+
+Skills:
+React.js, GraphQL, Node.js, MongoDB
+
+Experience:
+Frontend Developer | AppLabs | 2022–Present
+- Built UI components using React
+- Integrated GraphQL APIs
+
+Education:
+B.Tech | PTU | 2022
+
+Projects:
+- Dashboard UI system
+
+Experience Years: 3

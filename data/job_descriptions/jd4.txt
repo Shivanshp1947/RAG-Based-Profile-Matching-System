@@ -1,0 +1,43 @@
+Cloud Platform Engineer
+
+About the job
+Project Role : Cloud Platform Engineer
+
+Project Role Description : Designs, builds, tests, and deploys cloud application solutions that integrate cloud and non-cloud infrastructure. Can deploy infrastructure and platform environments, creates a proof of architecture to test architecture viability, security and performance.
+
+Must have skills : ServiceNow IT Operations Management
+
+Good to have skills : NA
+
+Minimum 3 Year(s) Of Experience Is Required
+
+Educational Qualification : 15 years full time education
+
+Summary
+
+As a Cloud Platform Engineer, a typical day involves designing and constructing cloud-based application solutions that seamlessly integrate both cloud and traditional infrastructure components. The role includes testing and deploying these solutions to ensure they meet performance and security standards. Additionally, the engineer develops and validates architectural proofs to assess the feasibility and robustness of the proposed cloud environments, ensuring that infrastructure and platform setups are optimized for operational efficiency and reliability.
+
+Roles & Responsibilities
+
+ Expected to perform independently and become an SME.
+ Required active participation/contribution in team discussions.
+ Contribute in providing solutions to work related problems.
+ Collaborate with cross-functional teams to ensure smooth deployment and integration of cloud applications.
+ Continuously monitor and optimize cloud infrastructure to enhance system performance and security.
+ Document architectural designs and deployment processes to support knowledge sharing and future maintenance.
+ Assist junior team members by providing guidance and support in understanding cloud platform concepts.
+
+Professional & Technical Skills
+
+ Must To Have Skills: Proficiency in ServiceNow IT Operations Management.
+ Strong knowledge of cloud infrastructure components and their integration with on-premises systems.
+ Experience in designing, testing, and deploying scalable cloud application solutions.
+ Familiarity with security best practices and performance optimization in cloud environments.
+ Ability to create and validate proof of architecture to ensure solution viability.
+ Skilled in troubleshooting and resolving issues related to cloud platform deployments.
+
+Additional Information
+
+ The candidate should have minimum 3 years of experience in ServiceNow IT Operations Management.
+ This position is based at our Gurugram office.
+ A 15 years full time education is required.

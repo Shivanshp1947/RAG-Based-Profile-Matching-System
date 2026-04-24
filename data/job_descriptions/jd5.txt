@@ -1,0 +1,44 @@
+AI Engineer
+
+About the job
+At Capgemini Invent, we believe difference drives change. As inventive transformation consultants, we blend our strategic, creative and scientific capabilities, collaborating closely with clients to deliver cutting-edge solutions. Join us to drive transformation tailored to our client's challenges of today and tomorrow. Informed and validated by science and data. Superpowered by creativity and design. All underpinned by technology created with purpose.
+
+Your Role
+
+Design, develop, and optimize OpenAI-powered applications, including multi-agent frameworks, chatbots, and AI-based customer support systems.
+
+Leverage agentic technologies (e.g., Autogen framework) to implement AI agents capable of collaborating and completing complex tasks autonomously.
+
+Build and maintain backend services using Python or .NET to support OpenAI integrations.
+
+Work with custom datasets, applying techniques such as chunking, embedding, and vector search for model fine-tuning and retrieval-augmented generation (RAG).
+
+Integrate Azure Cognitive Services (e.g., Text Analytics, Translator, Form Recognizer) to enhance functionality and intelligence of AI solutions.
+
+Ensure scalable and secure deployment of AI solutions on Azure, using services like Azure Functions, Azure App Service, and Azure Kubernetes Service (AKS).
+
+Regularly evaluate and fine-tune GPT models to ensure high performance and relevance
+
+Your Profile
+
+Proficient in Python or .NET for backend and AI integration development.
+
+Strong experience with OpenAI GPT models and their practical applications.
+
+Experience with agentic technologies (e.g., Autogen, LangGraph, CrewAI) for multi-agent systems.
+
+Familiarity with Microsoft Azure Cognitive Services and Azure AI Studio.
+
+Solid grasp of machine learning fundamentals, including training, fine-tuning, and evaluating language models.
+
+Practical knowledge of Natural Language Processing (NLP) techniques
+
+What You Will Love About Working Here
+
+We recognize the significance of flexible work arrangements to provide support. Be itremote work, or flexible work hours, you will get an environment to maintain healthy worklife balance.
+
+At the heart of our mission is your career growth. Our array of career growth programs anddiverse professions are crafted to support you in exploring a world of opportunities.
+
+Equip yourself with valuable certifications in the latest technologies such as Generative AI.
+
+Capgemini is a global business and technology transformation partner, helping organizations to accelerate their dual transition to a digital and sustainable world, while creating tangible impact for enterprises and society. It is a responsible and diverse group of 340,000 team members in more than 50 countries. With its strong over 55-year heritage, Capgemini is trusted by its clients to unlock the value of technology to address the entire breadth of their business needs. It delivers end-to-end services and solutions leveraging strengths from strategy and design to engineering, all fueled by its market leading capabilities in AI, generative AI, cloud and data, combined with its deep industry expertise and partner ecosystem.

@@ -1,0 +1,31 @@
+Name: Karan Mehta
+Email: karan.mehta.cloud@gmail.com
+Phone: +91-9012345678
+Location: Gurugram, India
+
+Summary:
+Cloud Platform Engineer with 3+ years of experience in cloud infrastructure, deployment, and ServiceNow ITOM.
+
+Skills:
+AWS, Azure, ServiceNow ITOM, Docker, Kubernetes, CI/CD, Cloud Architecture, Monitoring, DevOps
+
+Experience:
+Cloud Engineer | Accenture | 2022–Present
+- Designed and deployed cloud infrastructure solutions
+- Worked on ServiceNow ITOM integration
+- Built scalable cloud applications using AWS and Azure
+- Implemented monitoring and performance optimization
+
+DevOps Engineer | CloudOps Pvt Ltd | 2020–2022
+- Managed CI/CD pipelines
+- Containerized applications using Docker
+- Automated deployment workflows
+
+Education:
+B.Tech in IT | Delhi University | 2020
+
+Projects:
+- Cloud Monitoring System using AWS
+- Kubernetes deployment pipeline
+
+Experience Years: 3

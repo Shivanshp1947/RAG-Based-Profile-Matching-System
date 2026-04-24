@@ -1,0 +1,31 @@
+Name: Gaurav Mishra
+Email: gaurav.mishra.java@gmail.com
+Phone: +91-9088899900
+Location: Kanpur, India
+
+Summary:
+Senior Java Developer with 5+ years of experience building enterprise-grade backend systems using Spring Boot, Hibernate, and microservices architecture. Strong expertise in performance optimization and scalable API design.
+
+Skills:
+Java, Spring Boot, Spring MVC, Hibernate, JPA, MySQL, REST APIs, Microservices, Docker, AWS, Git
+
+Experience:
+Senior Java Developer | HCL Technologies | 2020–Present
+- Designed and developed microservices using Spring Boot
+- Built RESTful APIs handling high traffic systems
+- Optimized database queries improving performance by 30%
+- Implemented secure authentication using JWT
+
+Software Engineer | Tech Mahindra | 2018–2020
+- Developed backend modules using Java and Hibernate
+- Integrated MySQL databases with optimized schema design
+- Debugged production issues and improved system stability
+
+Education:
+B.Tech in Computer Science | AKTU | 2018
+
+Projects:
+- Enterprise Resource Planning (ERP) System
+- Banking Transaction Processing System
+
+Experience Years: 5

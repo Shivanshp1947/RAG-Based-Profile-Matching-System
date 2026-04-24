@@ -1,0 +1,36 @@
+# 🔹 Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# 🔹 Virtual environments
+rag_env/
+venv/
+.env/
+.env.*
+
+# 🔹 Vector DB (auto-generated)
+vector_db/
+
+# 🔹 Jupyter
+.ipynb_checkpoints/
+
+# 🔹 Logs & temp files
+*.log
+*.tmp
+*.temp
+
+# 🔹 OS files
+.DS_Store
+Thumbs.db
+
+# 🔹 IDE / Editor
+.vscode/
+.idea/
+
+# 🔹 Python build files (optional but professional)
+build/
+dist/
+*.egg-info/
+
+.env

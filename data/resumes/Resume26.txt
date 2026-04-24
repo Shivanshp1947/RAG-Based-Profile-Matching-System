@@ -1,0 +1,30 @@
+Name: Aman Bansal
+Email: aman.bansal.node@gmail.com
+Phone: +91-9111122233
+Location: Delhi, India
+
+Summary:
+Lead Backend Engineer with 7+ years of experience in Node.js, Elasticsearch, and scalable system architecture. Expertise in designing high-performance APIs and search systems.
+
+Skills:
+Node.js, Express.js, Elasticsearch, PostgreSQL, MongoDB, Docker, AWS, Redis, Microservices
+
+Experience:
+Lead Backend Engineer | StartupX | 2019–Present
+- Designed scalable backend architecture using Node.js microservices
+- Implemented Elasticsearch-based search systems
+- Optimized APIs handling millions of requests daily
+- Managed deployment pipelines and system monitoring
+
+Senior Developer | WebTech Solutions | 2017–2019
+- Developed REST APIs using Node.js and Express
+- Worked on MongoDB and PostgreSQL databases
+
+Education:
+B.Tech in Computer Science | IP University | 2017
+
+Projects:
+- Distributed Search Engine System
+- High-performance API Platform
+
+Experience Years: 7

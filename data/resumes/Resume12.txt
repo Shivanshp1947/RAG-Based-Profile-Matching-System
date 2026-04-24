@@ -1,0 +1,23 @@
+Name: Aakash Jain
+Email: aakash.fs@gmail.com
+Phone: +91-9878901236
+Location: Jaipur, India
+
+Summary:
+Full Stack Developer skilled in React and Node.js with 5 years experience.
+
+Skills:
+React, Node.js, MongoDB, AWS, GraphQL
+
+Experience:
+Developer | TCS | 2020–Present
+- Built full-stack apps
+- Improved system scalability
+
+Education:
+B.Tech | RTU | 2020
+
+Projects:
+- E-commerce platform
+
+Experience Years: 5

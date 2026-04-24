@@ -1,0 +1,23 @@
+Name: Saurabh Gupta
+Email: saurabh.node@gmail.com
+Phone: +91-9867890125
+Location: Bangalore, India
+
+Summary:
+Node.js Developer with 6 years experience in backend systems and microservices.
+
+Skills:
+Node.js, Express, PostgreSQL, Elasticsearch, AWS
+
+Experience:
+Senior Developer | Flipkart | 2020–Present
+- Built microservices architecture
+- Implemented Elasticsearch-based search
+
+Education:
+B.Tech | VTU | 2020
+
+Projects:
+- Distributed backend system
+
+Experience Years: 6

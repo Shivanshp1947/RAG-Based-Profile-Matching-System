@@ -1,0 +1,32 @@
+Name: Shivansh Pandey
+Email: shivansh.ai@gmail.com
+Phone: +91-9090909090
+Location: Ghaziabad, India
+
+Summary:
+AI Engineer specializing in Generative AI, RAG systems, and NLP with hands-on experience in OpenAI, vector databases, and multi-agent frameworks.
+
+Skills:
+Python, OpenAI API, LangChain, RAG, NLP, Machine Learning, ChromaDB, FAISS, Azure AI, FastAPI
+
+Experience:
+AI Engineer | InnovateAI Labs | 2024–Present
+- Built RAG-based systems using OpenAI embeddings
+- Implemented document chunking and semantic search
+- Developed multi-agent systems using LangGraph
+- Integrated vector databases (ChromaDB, FAISS)
+
+ML Engineer | DataMind | 2023–2024
+- Built NLP pipelines for text classification
+- Worked on OCR-based document classification
+- Fine-tuned transformer models
+
+Education:
+B.Tech in Computer Science | ABESIT | 2024
+
+Projects:
+- RAG-based Resume Matcher System
+- Sarcasm Detection using Deep Learning
+- OCR Document Classification System
+
+Experience Years: 0(Fresher)

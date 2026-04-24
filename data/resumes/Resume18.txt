@@ -1,0 +1,28 @@
+Name: Deepak Kumar
+Email: deepak.java@gmail.com
+Phone: +91-9033344455
+Location: Ghaziabad, India
+
+Summary:
+Java Developer with 3 years experience in enterprise application development using Spring Boot and Hibernate.
+
+Skills:
+Java, Spring Boot, Hibernate, MySQL, REST APIs, Microservices
+
+Experience:
+Java Developer | Infosys | 2022–Present
+- Developed backend services using Spring Boot
+- Optimized database queries improving performance
+
+Software Engineer | TechMahindra | 2021–2022
+- Built REST APIs using Java
+- Debugged production issues
+
+Education:
+B.Tech CSE | AKTU | 2021
+
+Projects:
+- Employee Management System
+- Banking REST API
+
+Experience Years: 3

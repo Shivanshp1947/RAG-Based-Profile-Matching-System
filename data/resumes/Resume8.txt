@@ -1,0 +1,24 @@
+Name: Neha Joshi
+Email: neha.joshi.java@gmail.com
+Phone: +91-9834567892
+Location: Noida, India
+
+Summary:
+Java Developer with 4 years experience in Spring Boot and Hibernate.
+
+Skills:
+Java, Spring Boot, Hibernate, MySQL, REST APIs
+
+Experience:
+Java Developer | TechWave | 2021–Present
+- Developed scalable backend services
+- Improved system performance by 25%
+
+Education:
+B.Tech CSE | AKTU | 2021
+
+Projects:
+- Banking API system
+- Inventory management system
+
+Experience Years: 4

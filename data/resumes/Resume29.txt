@@ -1,0 +1,29 @@
+Name: Tushar Jain
+Email: tushar.jain.devops@gmail.com
+Phone: +91-9144455566
+Location: Indore, India
+
+Summary:
+DevOps Engineer with 5+ years of experience in containerization, cloud deployment, and CI/CD pipeline automation.
+
+Skills:
+Docker, Kubernetes, AWS, Jenkins, CI/CD, Linux, Monitoring, DevOps
+
+Experience:
+DevOps Engineer | Wipro | 2020–Present
+- Built CI/CD pipelines using Jenkins
+- Managed Kubernetes clusters
+- Automated deployments using Docker
+
+Cloud Engineer | TechCloud | 2018–2020
+- Managed AWS infrastructure
+- Implemented monitoring and logging solutions
+
+Education:
+B.Tech in IT | DAVV | 2018
+
+Projects:
+- Containerized Deployment Platform
+- Cloud Monitoring Dashboard
+
+Experience Years: 5
